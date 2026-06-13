@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#070B18" />
+    <title>Грибное Нашествие</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-scene="loading">
+    <div id="loadingOverlay" class="loading-overlay" aria-live="polite">
+      <div class="moon-loader" aria-hidden="true"><span></span></div>
+      <h1 data-i18n="title"></h1>
+      <p data-i18n="loadingHint"></p>
+      <div class="loading-bar"><i></i></div>
+    </div>
+
+    <div class="game-shell" id="gameShell">
+      <header class="game-hud" id="gameHud">
+        <div class="hud-group hud-health" aria-live="polite">
+          <span class="hud-label" data-i18n="health"></span>
+          <span id="healthPips" class="health-pips"></span>
+        </div>
+        <div class="hud-group">
+          <span class="hud-label" data-i18n="score"></span>
+          <strong id="scoreValue">0</strong>
+        </div>
+        <div class="hud-group">
+          <span class="hud-label" data-i18n="best"></span>
+          <strong id="bestValue">0</strong>
+        </div>
+        <div class="hud-group">
+          <span class="hud-label" data-i18n="combo"></span>
+          <strong id="comboValue">x1</strong>
+        </div>
+        <div class="hud-group hud-sword-chip">
+          <img id="activeSwordIcon" alt="" class="sword-icon" />
+          <span class="hud-label" data-i18n="activeSword"></span>
+          <strong id="activeSwordName"></strong>
+        </div>
+        <div class="hud-group hud-progress">
+          <span class="hud-label" data-i18n="zoneClear"></span>
+          <span class="progress-track"><i id="zoneProgressBar"></i></span>
+        </div>
+        <div class="hud-actions">
+          <button class="icon-button" type="button" data-action="pause" data-i18n-title="pause" aria-label="">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z" /></svg>
+          </button>
+          <button class="icon-button" type="button" data-action="settings" data-i18n-title="settings" aria-label="">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.2 2.4 2.6.4-1.9 1.9.5 2.6L12 9l-2.4 1.3.5-2.6-1.9-1.9 2.6-.4L12 3zm0 8a4 4 0 100 8 4 4 0 000-8z" /></svg>
+          </button>
+          <button class="icon-button" type="button" data-action="back" data-i18n-title="back" aria-label="">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5L7 12l7 7v-4h6V9h-6z" /></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="game-stage" id="gameStage">
+        <div class="stage-frame" id="stageFrame">
+          <canvas id="gameCanvas" width="1280" height="720" aria-label="gameplay"></canvas>
+          <div id="stageMessage" class="stage-message" aria-live="polite"></div>
+        </div>
+      </main>
+
+      <section class="game-controls" id="gameControls" aria-label="mobile controls">
+        <section class="mobile-controls virtual-controls touch-controls" id="mobileControls">
+          <div class="move-controls">
+            <div class="joystick" id="joystick" role="application" aria-label="movement joystick">
+              <div class="joystick-ring"></div>
+              <div class="joystick-knob" id="joystickKnob"></div>
+            </div>
+          </div>
+          <div class="action-buttons">
+            <button class="touch-button btn-attack" type="button" data-touch-action="attack" data-i18n-aria="attack" aria-label="">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 24c7-2 13-8 18-18 0 12-5 19-17 21z" /></svg>
+              <span data-i18n="attack"></span>
+            </button>
+            <button class="touch-button btn-dash" type="button" data-touch-action="dash" data-i18n-aria="dash" aria-label="">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 10l7 6-7 6M15 10l7 6-7 6M24 10l4 6-4 6" /></svg>
+              <span data-i18n="dash"></span>
+            </button>
+            <button class="touch-button btn-backpack" type="button" data-touch-action="backpack" data-i18n-aria="backpack" aria-label="">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 12h14l2 15H7l2-15zm4 0V9a3 3 0 016 0v3" /></svg>
+              <span data-i18n="backpack"></span>
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <section class="game-overlay" id="gameOverlay" aria-live="polite">
+        <section class="screen screen-menu" data-screen="menu">
+          <div class="menu-card panel">
+            <div class="menu-moon" aria-hidden="true"></div>
+            <p class="eyebrow" data-i18n="themeName"></p>
+            <h1 class="game-title" data-i18n="title"></h1>
+            <p class="subtitle" data-i18n="subtitle"></p>
+            <div class="menu-actions">
+              <button class="primary-button" type="button" data-action="play" data-i18n="play"></button>
+              <button class="secondary-button" type="button" data-action="settings" data-i18n="settings"></button>
+            </div>
+            <div class="quick-row">
+              <button class="chip-button" type="button" data-action="toggleLang" data-i18n="languageSwitch"></button>
+              <button class="chip-button" type="button" data-action="toggleMute" data-i18n="mute"></button>
+            </div>
+            <p class="help-text" data-i18n="menuHelp"></p>
+          </div>
+        </section>
+
+        <section class="screen screen-game" data-screen="game" aria-hidden="true"></section>
+
+        <section class="screen screen-tutorial" data-screen="tutorial">
+          <div class="panel tutorial-card">
+            <h2 data-i18n="tutorialTitle"></h2>
+            <ul>
+              <li data-i18n="tutorialMove"></li>
+              <li data-i18n="tutorialAttack"></li>
+              <li data-i18n="tutorialBackpack"></li>
+            </ul>
+            <button class="primary-button" type="button" data-action="startGame" data-i18n="startHunt"></button>
+          </div>
+        </section>
+
+        <section class="screen screen-settings" data-screen="settings">
+          <div class="panel settings-card">
+            <h2 data-i18n="settings"></h2>
+            <div class="settings-grid">
+              <button class="toggle-button" type="button" data-action="setRu" data-i18n="languageRu"></button>
+              <button class="toggle-button" type="button" data-action="setEn" data-i18n="languageEn"></button>
+              <button class="toggle-button" type="button" data-action="toggleMusic" data-i18n="music"></button>
+              <button class="toggle-button" type="button" data-action="toggleSfx" data-i18n="sound"></button>
+              <button class="toggle-button" type="button" data-action="toggleMute" data-i18n="mute"></button>
+            </div>
+            <button class="secondary-button" type="button" data-action="closeSettings" data-i18n="back"></button>
+          </div>
+        </section>
+
+        <section class="screen screen-backpack" data-screen="backpack">
+          <div class="panel backpack-card">
+            <div class="panel-head">
+              <h2 data-i18n="chooseSword"></h2>
+              <button class="icon-button" type="button" data-action="closeBackpack" data-i18n-title="back" aria-label="">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+              </button>
+            </div>
+            <div class="sword-grid" id="swordGrid"></div>
+          </div>
+        </section>
+
+        <section class="screen screen-pause" data-screen="pause">
+          <div class="panel pause-card">
+            <h2 data-i18n="pause"></h2>
+            <button class="primary-button" type="button" data-action="resume" data-i18n="resume"></button>
+            <button class="secondary-button" type="button" data-action="restart" data-i18n="restart"></button>
+            <button class="secondary-button" type="button" data-action="settings" data-i18n="settings"></button>
+            <button class="secondary-button" type="button" data-action="menu" data-i18n="menu"></button>
+          </div>
+        </section>
+
+        <section class="screen screen-win" data-screen="win">
+          <div class="panel result-card win-panel">
+            <h2 data-i18n="victory"></h2>
+            <p class="result-line" id="winSummary"></p>
+            <p class="rank-seal" id="winRank"></p>
+            <div class="menu-actions">
+              <button class="primary-button" type="button" data-action="restart" data-i18n="restart"></button>
+              <button class="secondary-button" type="button" data-action="menu" data-i18n="menu"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen screen-lose" data-screen="lose">
+          <div class="panel result-card lose-panel">
+            <h2 data-i18n="gameOver"></h2>
+            <p data-i18n="loseReason"></p>
+            <p class="result-line" id="loseSummary"></p>
+            <div class="menu-actions">
+              <button class="primary-button" type="button" data-action="restart" data-i18n="restart"></button>
+              <button class="secondary-button" type="button" data-action="menu" data-i18n="menu"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen screen-result" data-screen="result" aria-hidden="true"></section>
+      </section>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>

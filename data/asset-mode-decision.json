@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "project_slug": "gamefabrica-game-10",
+  "external_asset_mode": true,
+  "procedural_asset_mode": false,
+  "procedural_skip_requested": false,
+  "decision_source": "default",
+  "reason": "External Asset Mode is enabled by default because the user did not request procedural assets.",
+  "prompt_markers": [],
+  "note": "“без внешних зависимостей” forbids CDN/hotlinks/backend/runtime login/API/build step, but does not forbid local licensed assets.",
+  "created_at": "2026-06-12T19:53:26.349Z"
+}

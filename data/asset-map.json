@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "stage": "3.45-asset-integration",
+  "project_slug": "gamefabrica-game-10",
+  "run_id": "run-20260612-225326-77b49f",
+  "session_id": "session-20260612-225326-d36d0e",
+  "game_title": "Грибное Нашествие",
+  "mode": "external-assets",
+  "fallback_used": false,
+  "partial_fallbacks_used": true,
+  "checked_candidates_count": 82,
+  "normalized_production_files_count": 58,
+  "direct_files_copied_count": 13,
+  "archive_audio_files_extracted_count": 45,
+  "game_asset_root": "game/gamefabrica-game-10/assets/",
+  "path_policy": "All gameplay paths are local, game-relative, and must resolve under game/gamefabrica-game-10/assets/. Do not hotlink.",
+  "assets": {
+    "player": {
+      "id": "player_main_assassin_clean",
+      "type": "spritesheet",
+      "role": "player",
+      "path": "assets/player/player_main_assassin_clean.png",
+      "source": "OpenGameArt",
+      "license": "CC0",
+      "attribution_required": false,
+      "source_url": "https://opengameart.org/content/anim-top-down-assassin",
+      "original_filename": "clean.png",
+      "normalized_filename": "player_main_assassin_clean.png",
+      "normalized": true,
+      "notes": "Copied from curated local download into role folder; use uniform draw scale, foot/base anchor, contact shadow, moon rim highlight, and dash afterimage overlay. The guide sheet was not promoted to production runtime asset.",
+      "normalization_notes": "Copied from curated local download into role folder; use uniform draw scale, foot/base anchor, contact shadow, moon rim highlight, and dash afterimage overlay. The guide sheet was not promoted to production runtime asset.",
+      "fallback": {
+        "mode": "procedural-only-if-load-fails",
+        "recipe": "Small sharp ninja silhouette with mask slit, scarf triangle, contact shadow, and cyan moon rim."
+      }
+    },
+    "enemy": [
+      {
+        "id": "enemy_mushroom_dude",
+        "type": "sprite",
+        "role": "enemy",
+        "path": "assets/enemy/enemy_mushroom_dude.png",
+        "source": "OpenGameArt",
+        "license": "CC0",
+        "attribution_required": false,
+        "source_url": "https://opengameart.org/content/mushroom-dude",
+        "original_filename": "mushroomdude.png",
+        "normalized_filename": "enemy_mushroom_dude.png",
+        "normalized": true,
+        "notes": "Basic mushroom enemy. Draw with thin ink outline, Spore Lime eye/glow accent, and small oval contact shadow.",
+        "normalization_notes": "Basic mushroom enemy. Draw with thin ink outline, Spore Lime eye/glow accent, and small oval contact shadow.",
+        "variants_to_generate": ["small_jumper", "poison", "spore_shooter"]
+      },
+      {
+        "id": "enemy_large_mushroom_boss",
+        "type": "sprite",
+        "role": "enemy_boss_or_obstacle",
+        "path": "assets/enemy/enemy_large_mushroom_boss.png",
+        "source": "OpenGameArt",
+        "license": "CC-BY 4.0 chosen from page's available licenses",
+        "attribution_required": true,
+        "source_url": "https://opengameart.org/content/large-mushroom",
+        "original_filename": "Mushroom.png",
+        "normalized_filename": "enemy_large_mushroom_boss.png",
+        "normalized": true,
+        "notes": "Large mushroom for tank/boss/hive prop. Preserve attribution; add violet aura, heavier shadow, and optional multi-eye overlay procedurally.",
+        "normalization_notes": "Large mushroom for tank/boss/hive prop. Preserve attribution; add violet aura, heavier shadow, and optional multi-eye overlay procedurally.",
+        "variants_to_generate": ["tank", "hive", "boss", "large_obstacle"]
+      }
+    ],
+    "items": {
+      "swords": [
+        {
+          "id": "weapon_wind_katana",
+          "type": "sprite_icon",
+          "role": "item_weapon_icon",
+          "path": "assets/items/item_sword_wind_katana.png",
+          "source": "OpenGameArt",
+          "license": "CC-BY 3.0 chosen from page's available licenses",
+          "attribution_required": true,
+          "source_url": "https://opengameart.org/content/sword-sprites",
+          "original_filename": "sword1.png",
+          "normalized_filename": "item_sword_wind_katana.png",
+          "normalized": true,
+          "notes": "Mapped to Катана Ветра / Wind Katana; visual effects, backpack padding, outlines, and trail chips remain GameFabrica-generated.",
+          "display_name_ru": "Катана Ветра",
+          "display_name_en": "Wind Katana",
+          "trail_recipe": "thin cyan S-arc, 120-180 ms"
+        },
+        {
+          "id": "weapon_heavy_nodachi",
+          "type": "sprite_icon",
+          "role": "item_weapon_icon",
+          "path": "assets/items/item_sword_heavy_nodachi.png",
+          "source": "OpenGameArt",
+          "license": "CC-BY 3.0 chosen from page's available licenses",
+          "attribution_required": true,
+          "source_url": "https://opengameart.org/content/sword-sprites",
+          "original_filename": "sword2.png",
+          "normalized_filename": "item_sword_heavy_nodachi.png",
+          "normalized": true,
+          "notes": "Mapped to Тяжёлый Нодати / Heavy Nodachi; visual effects, backpack padding, outlines, and trail chips remain GameFabrica-generated.",
+          "display_name_ru": "Тяжёлый Нодати",
+          "display_name_en": "Heavy Nodachi",
+          "trail_recipe": "wide vermilion brush stroke, heavier hit pause"
+        },
+        {
+          "id": "weapon_moon_tanto",
+          "type": "sprite_icon",
+          "role": "item_weapon_icon",
+          "path": "assets/items/item_sword_moon_tanto.png",
+          "source": "OpenGameArt",
+          "license": "CC-BY 3.0 chosen from page's available licenses",
+          "attribution_required": true,
+          "source_url": "https://opengameart.org/content/sword-sprites",
+          "original_filename": "sword3.png",
+          "normalized_filename": "item_sword_moon_tanto.png",
+          "normalized": true,
+          "notes": "Mapped to Лунный Танто / Moon Tanto; visual effects, backpack padding, outlines, and trail chips remain GameFabrica-generated.",
+          "display_name_ru": "Лунный Танто",
+          "display_name_en": "Moon Tanto",
+          "trail_recipe": "three short moon-silver ticks"
+        },
+        {
+          "id": "weapon_flame_blade",
+          "type": "sprite_icon",
+          "role": "item_weapon_icon",
+          "path": "assets/items/item_sword_flame_blade.png",
+          "source": "OpenGameArt",
+          "license": "CC-BY 3.0 chosen from page's available licenses",
+          "attribution_required": true,
+          "source_url": "https://opengameart.org/content/sword-sprites",
+          "original_filename": "sword4.png",
+          "normalized_filename": "item_sword_flame_blade.png",
+          "normalized": true,
+          "notes": "Mapped to Огненный Клинок / Flame Blade; visual effects, backpack padding, outlines, and trail chips remain GameFabrica-generated.",
+          "display_name_ru": "Огненный Клинок",
+          "display_name_en": "Flame Blade",
+          "trail_recipe": "ragged orange flame smear with short embers"
+        },
+        {
+          "id": "weapon_frost_cyber_sword",
+          "type": "sprite_icon",
+          "role": "item_weapon_icon",
+          "path": "assets/items/item_sword_frost_cyber_sword.png",
+          "source": "OpenGameArt",
+          "license": "CC-BY 3.0 chosen from page's available licenses",
+          "attribution_required": true,
+          "source_url": "https://opengameart.org/content/sword-sprites",
+          "original_filename": "sword5.png",
+          "normalized_filename": "item_sword_frost_cyber_sword.png",
+          "normalized": true,
+          "notes": "Mapped to Ледяной Сайбер-меч / Frost Cyber Sword; neon/ice treatment, backpack padding, outlines, and trail chips remain GameFabrica-generated.",
+          "display_name_ru": "Ледяной Сайбер-меч",
+          "display_name_en": "Frost Cyber Sword",
+          "trail_recipe": "angular cyan shards with light neon edge"
+        },
+        {
+          "id": "weapon_hunter_blade",
+          "type": "sprite_icon",
+          "role": "item_weapon_icon",
+          "path": "assets/items/item_sword_hunter_blade.png",
+          "source": "OpenGameArt",
+          "license": "CC-BY 3.0 chosen from page's available licenses",
+          "attribution_required": true,
+          "source_url": "https://opengameart.org/content/sword-sprites",
+          "original_filename": "sword6.png",
+          "normalized_filename": "item_sword_hunter_blade.png",
+          "normalized": true,
+          "notes": "Mapped to Клинок Охотника / Hunter Blade; visual effects, backpack padding, outlines, and trail chips remain GameFabrica-generated.",
+          "display_name_ru": "Клинок Охотника",
+          "display_name_en": "Hunter Blade",
+          "trail_recipe": "violet and Hunter Gold sigil slash"
+        }
+      ],
+      "collectable": {
+        "mode": "gamefabrica-generated-procedural",
+        "target_mapping": "collectable",
+        "notes": "No external collectable was selected; draw Spore Lime rewards procedurally so External Asset Mode remains intact without unsafe assets."
+      }
+    },
+    "background": [
+      {
+        "id": "background_lost_garden_tiles",
+        "type": "tileset_png",
+        "role": "background_environment",
+        "path": "assets/background/background_lost_garden_tiles.png",
+        "source": "OpenGameArt",
+        "license": "CC-BY 3.0",
+        "attribution_required": true,
+        "source_url": "https://opengameart.org/content/2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions",
+        "original_filename": "mountain_landscape.png",
+        "normalized_filename": "background_lost_garden_tiles.png",
+        "normalized": true,
+        "notes": "Copied as local tilesheet. Apply runtime cool blue-violet tint, procedural bamboo silhouettes, dojo slabs, spore decals, and y-sort contact shadows.",
+        "normalization_notes": "Copied as local tilesheet. Apply runtime cool blue-violet tint, procedural bamboo silhouettes, dojo slabs, spore decals, and y-sort contact shadows."
+      }
+    ],
+    "audio": {
+      "music": [
+        {
+          "id": "music_dark_woods_loop",
+          "type": "music_loop",
+          "role": "music_exploration",
+          "path": "assets/audio/music_dark_woods_loop.ogg",
+          "source": "OpenGameArt",
+          "license": "CC0",
+          "attribution_required": false,
+          "source_url": "https://opengameart.org/content/dark-woods-loop",
+          "original_filename": "dark_woods_in_game.ogg",
+          "normalized_filename": "music_dark_woods_loop.ogg",
+          "normalized": true,
+          "notes": "Exploration/night forest loop. Unlock audio only after user gesture."
+        },
+        {
+          "id": "music_jungle_battle_loop",
+          "type": "music_loop",
+          "role": "music_combat",
+          "path": "assets/audio/music_jungle_battle_loop.ogg",
+          "source": "OpenGameArt",
+          "license": "CC0",
+          "attribution_required": false,
+          "source_url": "https://opengameart.org/content/jungle-battle-loop",
+          "original_filename": "BattleLoop2.ogg",
+          "normalized_filename": "music_jungle_battle_loop.ogg",
+          "normalized": true,
+          "notes": "Combat loop. Use local audio element/WebAudio after gesture."
+        },
+        {
+          "id": "music_battle_march_boss",
+          "type": "music_loop",
+          "role": "music_boss",
+          "path": "assets/audio/music_battle_march_boss.wav",
+          "source": "OpenGameArt",
+          "license": "CC-BY 3.0",
+          "attribution_required": true,
+          "source_url": "https://opengameart.org/content/battle-march-epic-orchestral-music-loop",
+          "original_filename": "POL-battle-march-short.wav",
+          "normalized_filename": "music_battle_march_boss.wav",
+          "normalized": true,
+          "notes": "Boss loop; preserve PlayOnLoop attribution."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sfx_sword_attack_starninjas",
+          "type": "sfx_variants",
+          "role": "audio_sfx_slash",
+          "path": "assets/audio/sfx_sword_attack_01.ogg",
+          "variants": [
+            "assets/audio/sfx_sword_attack_01.ogg",
+            "assets/audio/sfx_sword_attack_02.ogg",
+            "assets/audio/sfx_sword_attack_03.ogg",
+            "assets/audio/sfx_sword_attack_04.ogg",
+            "assets/audio/sfx_sword_attack_05.ogg",
+            "assets/audio/sfx_sword_attack_06.ogg",
+            "assets/audio/sfx_sword_attack_07.ogg",
+            "assets/audio/sfx_sword_attack_08.ogg",
+            "assets/audio/sfx_sword_attack_09.ogg",
+            "assets/audio/sfx_sword_attack_10.ogg"
+          ],
+          "source": "OpenGameArt",
+          "license": "CC0",
+          "attribution_required": false,
+          "source_url": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+          "original_filename": "sword_attack_extracted_ogg_variants",
+          "normalized_filename": "sfx_sword_attack_01..10.ogg",
+          "normalized": true,
+          "notes": "Extracted only browser-safe OGG files from the selected archive; raw archive removed from runtime folders."
+        },
+        {
+          "id": "sfx_sword_clash_starninjas",
+          "type": "sfx_variants",
+          "role": "audio_sfx_hit_or_clash",
+          "path": "assets/audio/sfx_sword_clash_01.ogg",
+          "variants": [
+            "assets/audio/sfx_sword_clash_01.ogg",
+            "assets/audio/sfx_sword_clash_02.ogg",
+            "assets/audio/sfx_sword_clash_03.ogg",
+            "assets/audio/sfx_sword_clash_04.ogg",
+            "assets/audio/sfx_sword_clash_05.ogg",
+            "assets/audio/sfx_sword_clash_06.ogg",
+            "assets/audio/sfx_sword_clash_07.ogg",
+            "assets/audio/sfx_sword_clash_08.ogg",
+            "assets/audio/sfx_sword_clash_09.ogg",
+            "assets/audio/sfx_sword_clash_10.ogg"
+          ],
+          "source": "OpenGameArt",
+          "license": "CC0",
+          "attribution_required": false,
+          "source_url": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+          "original_filename": "sword_clash_extracted_ogg_variants",
+          "normalized_filename": "sfx_sword_clash_01..10.ogg",
+          "normalized": true,
+          "notes": "Extracted only browser-safe OGG files from the selected archive; raw archive removed from runtime folders; use for cut/hit/clash layers."
+        },
+        {
+          "id": "sfx_mushroom_squish_rubberduck",
+          "type": "sfx_variants",
+          "role": "audio_sfx_squish",
+          "path": "assets/audio/sfx_mushroom_squish_01.ogg",
+          "variants": [
+            "assets/audio/sfx_mushroom_squish_01.ogg",
+            "assets/audio/sfx_mushroom_squish_02.ogg",
+            "assets/audio/sfx_mushroom_squish_03.ogg",
+            "assets/audio/sfx_mushroom_squish_04.ogg",
+            "assets/audio/sfx_mushroom_squish_05.ogg",
+            "assets/audio/sfx_mushroom_squish_06.ogg",
+            "assets/audio/sfx_mushroom_squish_07.ogg",
+            "assets/audio/sfx_mushroom_squish_08.ogg",
+            "assets/audio/sfx_mushroom_squish_09.ogg",
+            "assets/audio/sfx_mushroom_squish_10.ogg",
+            "assets/audio/sfx_mushroom_squish_11.ogg",
+            "assets/audio/sfx_mushroom_squish_12.ogg",
+            "assets/audio/sfx_mushroom_squish_13.ogg",
+            "assets/audio/sfx_mushroom_squish_14.ogg",
+            "assets/audio/sfx_mushroom_squish_15.ogg",
+            "assets/audio/sfx_mushroom_squish_16.ogg",
+            "assets/audio/sfx_mushroom_squish_17.ogg",
+            "assets/audio/sfx_mushroom_squish_18.ogg",
+            "assets/audio/sfx_mushroom_squish_19.ogg",
+            "assets/audio/sfx_mushroom_squish_20.ogg",
+            "assets/audio/sfx_mushroom_squish_21.ogg",
+            "assets/audio/sfx_mushroom_squish_22.ogg",
+            "assets/audio/sfx_mushroom_squish_23.ogg",
+            "assets/audio/sfx_mushroom_squish_24.ogg",
+            "assets/audio/sfx_mushroom_squish_25.ogg"
+          ],
+          "source": "OpenGameArt",
+          "license": "CC0",
+          "attribution_required": false,
+          "source_url": "https://opengameart.org/content/25-cc0-mud-sfx",
+          "original_filename": "mud_squish_extracted_ogg_variants",
+          "normalized_filename": "sfx_mushroom_squish_01..25.ogg",
+          "normalized": true,
+          "notes": "Extracted only browser-safe OGG files from the selected archive; raw archive removed from runtime folders; use as mushroom cut/death squish layer."
+        }
+      ]
+    },
+    "obstacle": {
+      "mode": "mixed",
+      "external_reuse": ["enemy_large_mushroom_boss"],
+      "procedural_fallback": "Draw bamboo stumps, dojo slabs, rocks, and oversized mushroom obstacles procedurally if a distinct obstacle sprite is needed."
+    },
+    "projectile": {
+      "mode": "gamefabrica-generated-procedural",
+      "target_mapping": "projectile",
+      "notes": "No external projectile selected; render poison/coral spore projectiles procedurally."
+    },
+    "ui": {
+      "mode": "gamefabrica-generated",
+      "role": "ui",
+      "notes": "HUD, buttons, menus, backpack cards, joystick, icons, localized text, and screen overlays stay generated by GameFabrica; do not use external UI packs."
+    },
+    "archive_or_support_fallbacks": [
+      {
+        "id": "environment_kenney_platformer_kit",
+        "source": "Kenney",
+        "license_note": "CC0 / Kenney free assets",
+        "original_filename": "kenney_platformer_kit_archive_removed_after_fallback",
+        "reason": "Archive contains mostly 3D model formats and preview PNGs rather than selected 2D top-down production sprites; not promoted to runtime gameplay assets.",
+        "fallback_mapping": "Use procedural bamboo, rocks, ground patches, and ruins instead."
+      },
+      {
+        "id": "environment_kenney_mini_dungeon",
+        "source": "Kenney",
+        "license_note": "CC0 / Kenney free assets",
+        "original_filename": "kenney_mini_dungeon_archive_removed_after_fallback",
+        "reason": "Archive contains mostly 3D model formats and preview PNGs; not needed for the 2D+ Canvas runtime production set.",
+        "fallback_mapping": "Use procedural dojo slabs, walls, stairs, and ruin silhouettes."
+      },
+      {
+        "id": "lighting_kenney_light_masks",
+        "source": "Kenney",
+        "license_note": "CC0 / Kenney free assets",
+        "original_filename": "kenney_light_masks_archive_removed_after_fallback",
+        "reason": "Optional support archive. Runtime can generate spore glows and moon masks with Canvas gradients; no external UI/effect dependency is required.",
+        "fallback_mapping": "Use Canvas radial/conic gradients and lowFx solid glows."
+      }
+    ]
+  },
+  "game_developer_instructions": [
+    "Read this asset-map before loading gameplay assets.",
+    "Do not hotlink; every listed gameplay/audio path is local under game/gamefabrica-game-10/assets/.",
+    "Use external player, mushroom, swords, environment tiles, SFX, and music when the files load successfully.",
+    "Fallback drawing is procedural only for missing/failed loads and for entries explicitly marked as procedural or archive/support fallback.",
+    "UI/HUD/buttons/menus remain GameFabrica-generated even in External Asset Mode.",
+    "Audio must unlock only after a user gesture and must fail silently if blocked or missing."
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "project_slug": "gamefabrica-game-10",
+  "synced_at": "2026-06-13T21:11:46.284Z",
+  "source": "artifacts/runs/gamefabrica-game-10",
+  "target": "game/gamefabrica-game-10/data",
+  "files": [
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\brief.md",
+      "target": "game\\gamefabrica-game-10\\data\\brief.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\game-design.md",
+      "target": "game\\gamefabrica-game-10\\data\\game-design.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\technical-plan.md",
+      "target": "game\\gamefabrica-game-10\\data\\technical-plan.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\design-direction.md",
+      "target": "game\\gamefabrica-game-10\\data\\design-direction.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\design-diversity-report.md",
+      "target": "game\\gamefabrica-game-10\\data\\design-diversity-report.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\visual-style-guide.md",
+      "target": "game\\gamefabrica-game-10\\data\\visual-style-guide.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\procedural-assets-spec.md",
+      "target": "game\\gamefabrica-game-10\\data\\procedural-assets-spec.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\asset-drawing-recipes.md",
+      "target": "game\\gamefabrica-game-10\\data\\asset-drawing-recipes.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\asset-search-plan.md",
+      "target": "game\\gamefabrica-game-10\\data\\asset-search-plan.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\asset-candidates.md",
+      "target": "game\\gamefabrica-game-10\\data\\asset-candidates.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\selected-assets-manifest.json",
+      "target": "game\\gamefabrica-game-10\\data\\selected-assets-manifest.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\asset-license-report.md",
+      "target": "game\\gamefabrica-game-10\\data\\asset-license-report.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\pipeline-state.json",
+      "target": "game\\gamefabrica-game-10\\data\\pipeline-state.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\gamefabrica-handoff.md",
+      "target": "game\\gamefabrica-game-10\\data\\gamefabrica-handoff.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\github-reference-report.md",
+      "target": "game\\gamefabrica-game-10\\data\\github-reference-report.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\github-candidates.json",
+      "target": "game\\gamefabrica-game-10\\data\\github-candidates.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\github-source-manifest.json",
+      "target": "game\\gamefabrica-game-10\\data\\github-source-manifest.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\engine-decision.md",
+      "target": "game\\gamefabrica-game-10\\data\\engine-decision.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\allowed-engine-manifest.json",
+      "target": "game\\gamefabrica-game-10\\data\\allowed-engine-manifest.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-github-reference.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-github-reference.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-github-stage-required.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-github-stage-required.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-engine-decision.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-engine-decision.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\asset-mode-decision.json",
+      "target": "game\\gamefabrica-game-10\\data\\asset-mode-decision.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\external-asset-search-report.md",
+      "target": "game\\gamefabrica-game-10\\data\\external-asset-search-report.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\external-asset-candidates.json",
+      "target": "game\\gamefabrica-game-10\\data\\external-asset-candidates.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\external-assets-manifest.json",
+      "target": "game\\gamefabrica-game-10\\data\\external-assets-manifest.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\asset-map.json",
+      "target": "game\\gamefabrica-game-10\\data\\asset-map.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\ASSET_CREDITS.md",
+      "target": "game\\gamefabrica-game-10\\data\\ASSET_CREDITS.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\asset-integration-report.md",
+      "target": "game\\gamefabrica-game-10\\data\\asset-integration-report.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-external-assets.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-external-assets.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-asset-acquisition-required.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-asset-acquisition-required.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-playability-smoke.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-playability-smoke.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-asset-map.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-asset-map.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-asset-credits.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-asset-credits.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\external-asset-style-unification-plan.md",
+      "target": "game\\gamefabrica-game-10\\data\\external-asset-style-unification-plan.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\run-context.json",
+      "target": "game\\gamefabrica-game-10\\data\\run-context.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\run.lock.json",
+      "target": "game\\gamefabrica-game-10\\data\\run.lock.json",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-asset-manifest.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-asset-manifest.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-dashboard-visual-quality.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-dashboard-visual-quality.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-dashboard.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-dashboard.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-design-diversity.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-design-diversity.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-game-data-folder.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-game-data-folder.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-game-visual-quality.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-game-visual-quality.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-live-dashboard.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-live-dashboard.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-mobile-controls.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-mobile-controls.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-proportional-scaling.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-proportional-scaling.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-run-lock.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-run-lock.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-runtime-isolation.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-runtime-isolation.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-screen-flow.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-screen-flow.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-stage-2.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-stage-2.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-stage-3-5.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-stage-3-5.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-stage-3.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-stage-3.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-stage-4.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-stage-4.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-ui-localization.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-ui-localization.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report-yandex-readiness.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report-yandex-readiness.md",
+      "status": "copied"
+    },
+    {
+      "source": "artifacts\\runs\\gamefabrica-game-10\\test-report.md",
+      "target": "game\\gamefabrica-game-10\\data\\test-reports\\test-report.md",
+      "status": "copied"
+    }
+  ],
+  "missing_optional_files": []
+}

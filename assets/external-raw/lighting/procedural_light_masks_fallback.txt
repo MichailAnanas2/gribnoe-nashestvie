@@ -1,0 +1,2 @@
+Kenney light-mask support archive was not promoted to runtime gameplay assets.
+Runtime uses Canvas radial gradients, spore glows, and reduced-motion-safe procedural lighting.

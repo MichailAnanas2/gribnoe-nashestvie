@@ -1,0 +1,40 @@
+{
+  "project_slug": "gamefabrica-game-10",
+  "run_id": "run-20260612-225326-77b49f",
+  "session_id": "session-20260612-225326-d36d0e",
+  "stage": "3.10-github-mechanic-reference",
+  "engine_allowed": false,
+  "engine": null,
+  "license": null,
+  "cdn_required": false,
+  "backend_required": false,
+  "build_step_required": false,
+  "typescript_required": false,
+  "allowed_runtime": "controlled-engine-vanilla-js-canvas-dom-css",
+  "allowed_core_apis": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Canvas 2D",
+    "DOM",
+    "SVG/CSS for UI/fallback effects",
+    "Web Audio API after user gesture",
+    "localStorage with try/catch fallback"
+  ],
+  "forbidden_engines": [
+    "Phaser",
+    "PixiJS",
+    "Three.js",
+    "Matter.js",
+    "Planck.js",
+    "Kaboom.js"
+  ],
+  "forbidden_runtime_dependencies": [
+    "runtime CDN/hotlinks",
+    "backend",
+    "login/auth requirement",
+    "mandatory build step",
+    "TypeScript-only implementation"
+  ],
+  "reason": "Project brief and game-design explicitly require frontend-only HTML/CSS/JavaScript without Phaser/PixiJS/Three.js. Use a small controlled game loop and scene/input/audio state gates instead of an external game engine."
+}

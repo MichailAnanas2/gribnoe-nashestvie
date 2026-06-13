@@ -1,0 +1,2 @@
+Kenney environment support archives were not promoted to runtime gameplay assets.
+Runtime uses normalized Lost Garden tiles plus procedural bamboo, rocks, ground patches, dojo slabs, and ruins.

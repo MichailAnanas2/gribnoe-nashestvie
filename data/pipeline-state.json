@@ -1,0 +1,317 @@
+{
+  "project": "GameFabrica",
+  "project_name": "GameFabrica Game",
+  "project_slug": "gamefabrica-game-10",
+  "run_id": "run-20260612-225326-77b49f",
+  "session_id": "session-20260612-225326-d36d0e",
+  "stage": "done",
+  "status": "PASS",
+  "mode": "runtime_game_generation_mode",
+  "current_stage": "done",
+  "user_prompt": "Игра с открытым миром 2д+ (псевдо 3д) стиль ближе к аниме. Главный герой крутой ниндзя охотник, сражаешься с грибами с глазами, с помощью разных мечей (6 разных вариантов) можно сменить в рюкзаке. Сопровождение крутыми музыкальными ассетами. Звуки меча когда срезают гриб. Название игры: \"Грибное Нашествие\".",
+  "asset_mode_decision": {
+    "version": 1,
+    "project_slug": "gamefabrica-game-10",
+    "external_asset_mode": true,
+    "procedural_asset_mode": false,
+    "procedural_skip_requested": false,
+    "decision_source": "default",
+    "reason": "External Asset Mode is enabled by default because the user did not request procedural assets.",
+    "prompt_markers": [],
+    "note": "“без внешних зависимостей” forbids CDN/hotlinks/backend/runtime login/API/build step, but does not forbid local licensed assets.",
+    "created_at": "2026-06-12T19:53:26.349Z"
+  },
+  "external_asset_mode": true,
+  "procedural_asset_mode": false,
+  "procedural_skip_requested": false,
+  "game_dir": "game/gamefabrica-game-10",
+  "artifacts_dir": "artifacts/runs/gamefabrica-game-10",
+  "dashboard": {
+    "version": "stage-4-16",
+    "updated_at": "2026-06-13T20:54:26.884Z"
+  },
+  "dashboard_path": "artifacts/runs/gamefabrica-game-10/pipeline-view.html",
+  "dashboard_url": "http://localhost:4317/run/gamefabrica-game-10",
+  "runtime_isolation": {
+    "enabled": true,
+    "allowed_write_roots": [
+      "game/gamefabrica-game-10",
+      "game/gamefabrica-game-10/assets",
+      "game/gamefabrica-game-10/ASSET_CREDITS.md",
+      "game/gamefabrica-game-10/data",
+      "artifacts/runs/gamefabrica-game-10",
+      "artifacts/runs/gamefabrica-game-10/downloaded-assets",
+      "artifacts/runs/gamefabrica-game-10/external-*",
+      "artifacts/runs/gamefabrica-game-10/asset-map.json",
+      "artifacts/runs/gamefabrica-game-10/ASSET_CREDITS.md",
+      "artifacts/runs/gamefabrica-game-10/asset-integration-report.md",
+      "artifacts/current-run.json",
+      "artifacts/run-registry.json"
+    ],
+    "forbidden_write_roots": [
+      ".opencode",
+      "scripts",
+      "docs",
+      "backups",
+      "root-configs",
+      "validators",
+      "agents",
+      "commands",
+      "skills"
+    ],
+    "system_fix_required": false,
+    "system_fix_reason": null
+  },
+  "dashboard_state": {
+    "version": "animated-svg-v1",
+    "last_rendered_at": null
+  },
+  "game_data": {
+    "enabled": true,
+    "data_dir": "game/gamefabrica-game-10/data",
+    "reports_dir": "game/gamefabrica-game-10/data/test-reports",
+    "manifest": "game/gamefabrica-game-10/data/data-manifest.json",
+    "status": "PASS"
+  },
+  "stages": [
+    {
+      "id": "stage-1-brief",
+      "label": "Brief",
+      "agent": "brif_angela",
+      "role": "Brief Expander",
+      "status": "PASS",
+      "validator": "validate-brief",
+      "output": "brief.md",
+      "completed_at": "2026-06-12T19:57:52.512Z"
+    },
+    {
+      "id": "stage-2-game-design",
+      "label": "Game Design",
+      "agent": "game_designer",
+      "role": "Game Designer",
+      "status": "PASS",
+      "repair_attempts": 1,
+      "validator": "validate-game-design",
+      "output": "game-design.md",
+      "completed_at": "2026-06-12T20:05:10.364Z"
+    },
+    {
+      "id": "stage-3-10-github-reference",
+      "label": "GitHub Reference",
+      "agent": "github_mechanic_scout",
+      "role": "Mechanic Scout",
+      "status": "PASS",
+      "validator": "validate-github-reference",
+      "output": "github-reference-report.md",
+      "completed_at": "2026-06-12T20:52:17.380Z"
+    },
+    {
+      "id": "stage-3-technical-plan",
+      "label": "Technical Plan",
+      "agent": "technical_architect",
+      "role": "Technical Architect",
+      "status": "PASS",
+      "repair_attempts": 1,
+      "validator": "validate-technical-plan",
+      "output": "technical-plan.md",
+      "completed_at": "2026-06-12T21:00:48.459Z"
+    },
+    {
+      "id": "stage-3-25-asset-research",
+      "label": "Asset Research",
+      "agent": "asset_researcher",
+      "role": "Asset Researcher",
+      "status": "PASS",
+      "validator": "validate-asset-manifest",
+      "output": "selected-assets-manifest.json",
+      "completed_at": "2026-06-12T21:10:22.540Z"
+    },
+    {
+      "id": "stage-3-30-external-assets",
+      "label": "External Assets",
+      "agent": "external_asset_curator",
+      "role": "Asset Curator",
+      "status": "PASS",
+      "repair_attempts": 1,
+      "validator": "validate-external-assets",
+      "output": "external-assets-manifest.json",
+      "completed_at": "2026-06-12T21:28:05.207Z"
+    },
+    {
+      "id": "stage-3-35-design-direction",
+      "label": "Design Direction",
+      "agent": "design_style_director",
+      "role": "Design Style Director",
+      "status": "PASS",
+      "validator": "validate-design-diversity",
+      "output": "design-direction.md",
+      "completed_at": "2026-06-12T21:35:31.912Z"
+    },
+    {
+      "id": "stage-3-45-asset-integration",
+      "label": "Asset Integration",
+      "agent": "asset_integrator",
+      "role": "Asset Integrator",
+      "status": "PASS",
+      "repair_attempts": 1,
+      "validator": "validate-asset-map",
+      "output": "asset-map.json",
+      "completed_at": "2026-06-13T07:14:17.442Z"
+    },
+    {
+      "id": "stage-3-5-procedural-assets",
+      "label": "Procedural Assets",
+      "agent": "procedural_asset_artist",
+      "role": "Procedural Asset Artist",
+      "status": "PASS",
+      "repair_attempts": 1,
+      "validator": "validate-procedural-assets",
+      "output": "visual artifacts",
+      "completed_at": "2026-06-13T07:22:57.425Z"
+    },
+    {
+      "id": "stage-4-game-build",
+      "label": "Game Build",
+      "agent": "game_developer",
+      "role": "Game Developer",
+      "status": "PASS",
+      "repair_attempts": 2,
+      "validator": "validate-screen-flow",
+      "completed_at": "2026-06-13T08:09:49.167Z"
+    },
+    {
+      "id": "stage-4-quality-gates",
+      "label": "Quality Gates",
+      "agent": "validators",
+      "role": "Validators",
+      "status": "PASS",
+      "completed_at": "2026-06-13T08:09:49.167Z"
+    },
+    {
+      "id": "stage-4-data-sync",
+      "label": "QA Playtest Next",
+      "agent": "gamefabrica_orchestrator_michail",
+      "role": "Future QA Handoff",
+      "status": "WAITING",
+      "completed_at": "2026-06-13T08:09:49.167Z",
+      "validator": "validate-game-data-folder",
+      "output": "test-report-game-data-folder.md",
+      "note": "Game data folder already validated PASS; workstation kept WAITING to show next future agent slot."
+    },
+    {
+      "id": "stage-5-qa-playtest",
+      "label": "QA Playtest",
+      "agent": "qa_playtester",
+      "role": "Future QA Playtester",
+      "status": "WAITING",
+      "validator": "validate-qa-playtest"
+    }
+  ],
+  "auto_repair": {
+    "enabled": true,
+    "max_repair_attempts": 3,
+    "current_attempt": 0,
+    "last_failed_validator": null,
+    "responsible_agent": null,
+    "last_error": null
+  },
+  "validators": [
+    {
+      "name": "validate-screen-flow",
+      "status": "pass",
+      "output": "test-report-screen-flow.md"
+    },
+    {
+      "name": "validate-asset-manifest",
+      "status": "pass",
+      "output": "test-report-asset-manifest.md"
+    },
+    {
+      "name": "validate-external-assets",
+      "status": "pass",
+      "output": "test-report-external-assets.md"
+    },
+    {
+      "name": "validate-asset-map",
+      "status": "pass",
+      "output": "test-report-asset-map.md"
+    },
+    {
+      "name": "validate-asset-credits",
+      "status": "pass",
+      "output": "test-report-asset-credits.md"
+    },
+    {
+      "name": "validate-design-diversity",
+      "status": "pass",
+      "output": "test-report-design-diversity.md"
+    },
+    {
+      "name": "validate-mobile-controls",
+      "status": "pass",
+      "output": "test-report-mobile-controls.md"
+    },
+    {
+      "name": "validate-yandex-readiness",
+      "status": "pass",
+      "output": "test-report-yandex-readiness.md"
+    },
+    {
+      "name": "validate-proportional-scaling",
+      "status": "pass",
+      "output": "test-report-proportional-scaling.md"
+    },
+    {
+      "name": "validate-game-data-folder",
+      "status": "pass",
+      "output": "test-report-game-data-folder.md"
+    },
+    {
+      "name": "validate-dashboard",
+      "status": "pass",
+      "output": "test-report-dashboard.md"
+    },
+    {
+      "name": "validate-github-reference",
+      "status": "pass",
+      "output": "test-report-github-reference.md"
+    },
+    {
+      "name": "validate-engine-decision",
+      "status": "pass",
+      "output": "test-report-engine-decision.md"
+    },
+    {
+      "name": "validate-runtime-isolation",
+      "status": "pass",
+      "output": "test-report-runtime-isolation.md"
+    },
+    {
+      "name": "validate-run-lock",
+      "status": "pass",
+      "output": "test-report-run-lock.md"
+    }
+  ],
+  "next_stage": "add-qa-playtester-agent",
+  "lock": {
+    "project_slug": "gamefabrica-game-10",
+    "run_id": "run-20260612-225326-77b49f",
+    "session_id": "session-20260612-225326-d36d0e",
+    "owner": "opencode",
+    "status": "locked",
+    "created_at": "2026-06-12T19:53:26.439Z",
+    "updated_at": "2026-06-13T08:09:04.523Z",
+    "expires_at": "2026-06-13T08:24:04.523Z",
+    "heartbeat_at": "2026-06-13T08:09:04.523Z",
+    "takeover_reason": "same-session continuation after lock expiry during long full pipeline run",
+    "takeover_at": "2026-06-13T08:09:04.523Z",
+    "expired": true,
+    "active": false,
+    "label": "expired"
+  },
+  "current_agent": "gamefabrica_orchestrator_michail",
+  "updated_at": "2026-06-13T08:12:00.949Z",
+  "last_failed_validator": null,
+  "responsible_agent": null,
+  "completed_at": "2026-06-13T08:09:49.167Z"
+}

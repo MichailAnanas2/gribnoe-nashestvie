@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "stage": "3.30-external-asset-mode",
+  "project_slug": "gamefabrica-game-10",
+  "run_id": "run-20260612-225326-77b49f",
+  "session_id": "session-20260612-225326-d36d0e",
+  "external_asset_mode": true,
+  "checked_candidates_count": 82,
+  "search_result_rows_reviewed": "250+",
+  "candidate_sources": ["opengameart", "itchio", "kenney", "freesound"],
+  "source_status": {
+    "opengameart": "available; selected files downloaded after page license verification",
+    "kenney": "available; CC0 packs downloaded as safe backups/support",
+    "itchio": "available but no runtime-selected asset due unknown license in current flow",
+    "freesound": "unavailable in MCP status"
+  },
+  "selected_candidate_ids": [
+    "opengameart:anim-top-down-assassin",
+    "opengameart:mushroom-dude",
+    "opengameart:large-mushroom",
+    "opengameart:sword-sprites",
+    "opengameart:2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions",
+    "kenney:platformer-kit",
+    "kenney:mini-dungeon",
+    "kenney:light-masks",
+    "opengameart:20-sword-sound-effects-attacks-and-clashes",
+    "opengameart:25-cc0-mud-sfx",
+    "opengameart:dark-woods-loop",
+    "opengameart:jungle-battle-loop",
+    "opengameart:battle-march-epic-orchestral-music-loop"
+  ],
+  "candidates_by_category": {
+    "player_character": {
+      "checked_count": 14,
+      "selected": [
+        {
+          "id": "opengameart:anim-top-down-assassin",
+          "title": "Anim. Top Down Assassin",
+          "source": "opengameart",
+          "url": "https://opengameart.org/content/anim-top-down-assassin",
+          "license_verified": "CC0",
+          "decision": "selected-downloaded",
+          "local_files": [
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/player/anim-top-down-assassin_clean.png",
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/player/anim-top-down-assassin_guide.png"
+          ]
+        }
+      ],
+      "checked_candidates": [
+        {"n": 1, "title": "Ninja Adventure - Free Sprite", "source": "opengameart", "url": "https://opengameart.org/content/ninja-adventure-free-sprite", "decision": "deferred-license-or-fit-not-selected"},
+        {"n": 2, "title": "Ninja Girl - Free Sprite", "source": "opengameart", "url": "https://opengameart.org/content/ninja-girl-free-sprite", "decision": "deferred"},
+        {"n": 3, "title": "Ninja", "source": "opengameart", "url": "https://opengameart.org/content/ninja", "decision": "deferred"},
+        {"n": 4, "title": "Ninja [Animated]", "source": "opengameart", "url": "https://opengameart.org/content/ninja-animated", "decision": "deferred"},
+        {"n": 5, "title": "8-Bit Ninja", "source": "opengameart", "url": "https://opengameart.org/content/8-bit-ninja-0", "decision": "deferred-style-less-fitting"},
+        {"n": 6, "title": "Ninja Run - Free Sprites", "source": "opengameart", "url": "https://opengameart.org/content/ninja-run-free-sprites", "decision": "deferred-sideview-risk"},
+        {"n": 7, "title": "Anim. Top Down Assassin", "source": "opengameart", "url": "https://opengameart.org/content/anim-top-down-assassin", "decision": "selected-downloaded"},
+        {"n": 8, "title": "Assassin, Mage, Viking Sprites Pixel Art", "source": "opengameart", "url": "https://opengameart.org/content/assassin-mage-viking-sprites-pixel-art", "decision": "deferred"},
+        {"n": 9, "title": "Dark Elf Assassin", "source": "opengameart", "url": "https://opengameart.org/content/dark-elf-assassin", "decision": "deferred"},
+        {"n": 10, "title": "Anime Fights - Red Ninja", "source": "itchio", "url": "https://gabriel-game-dev.itch.io/anime-fights-red-ninja", "decision": "rejected-unknown-license-rip-risk"},
+        {"n": 11, "title": "Ninja Zombies Hunter", "source": "itchio", "url": "https://dotlions.itch.io/ninja-zombies-hunter", "decision": "rejected-likely-game-page-or-unknown-license"},
+        {"n": 12, "title": "Demon Hunter", "source": "itchio", "url": "https://rafael-soledad.itch.io/demon-hunter", "decision": "deferred-unknown-license"},
+        {"n": 13, "title": "ShinobiClash", "source": "itchio", "url": "https://archravenger.itch.io/shinobiclash", "decision": "rejected-likely-game-page"},
+        {"n": 14, "title": "Shinobi Sprint", "source": "itchio", "url": "https://anome.itch.io/shinobi-sprint", "decision": "rejected-likely-game-page"}
+      ]
+    },
+    "enemy_mushroom": {
+      "checked_count": 14,
+      "selected": [
+        {
+          "id": "opengameart:mushroom-dude",
+          "title": "Mushroom, Dude",
+          "source": "opengameart",
+          "url": "https://opengameart.org/content/mushroom-dude",
+          "license_verified": "CC0",
+          "decision": "selected-downloaded",
+          "local_files": ["artifacts/runs/gamefabrica-game-10/downloaded-assets/enemy/mushroomdude.png"]
+        },
+        {
+          "id": "opengameart:large-mushroom",
+          "title": "Large Mushroom",
+          "source": "opengameart",
+          "url": "https://opengameart.org/content/large-mushroom",
+          "license_verified": "CC-BY 4.0 option chosen",
+          "decision": "selected-downloaded",
+          "local_files": ["artifacts/runs/gamefabrica-game-10/downloaded-assets/enemy/large_mushroom_boss.png"]
+        }
+      ],
+      "checked_candidates": [
+        {"n": 15, "title": "Mushroom Enemy", "source": "itchio", "url": "https://republic32.itch.io/mushroom-enemy", "decision": "rejected-unknown-license"},
+        {"n": 16, "title": "Animated Sprites 2D - Platformer Mushroom Enemy", "source": "itchio", "url": "https://kynarethgoddess.itch.io/haunted-forest-enemy", "decision": "deferred-unknown-license"},
+        {"n": 17, "title": "Evil Mushroom Pixel Art Pack", "source": "itchio", "url": "https://pinogames.itch.io/evil-mushroom-pixel-art-pack", "decision": "rejected-unknown-license"},
+        {"n": 18, "title": "Fantasy Enemy - Mushrooms 16x16 px", "source": "itchio", "url": "https://quillgrafit.itch.io/fantasy-enemy-mushrooms-16x16-px", "decision": "deferred-unknown-license"},
+        {"n": 19, "title": "Forest Fiends - Free Character Pack", "source": "opengameart", "url": "https://opengameart.org/content/forest-fiends-free-character-pack", "decision": "deferred-fit-less-exact"},
+        {"n": 20, "title": "Blarumyrran's publicdomain Wesnoth sprites", "source": "opengameart", "url": "https://opengameart.org/content/blarumyrrans-publicdomain-wesnoth-sprites", "decision": "deferred-fit-less-exact"},
+        {"n": 21, "title": "Mushroom, Dude", "source": "opengameart", "url": "https://opengameart.org/content/mushroom-dude", "decision": "selected-downloaded"},
+        {"n": 22, "title": "Large Mushroom", "source": "opengameart", "url": "https://opengameart.org/content/large-mushroom", "decision": "selected-downloaded"},
+        {"n": 23, "title": "Giant Mushroom (Red)", "source": "opengameart", "url": "https://opengameart.org/content/giant-mushroom-red", "decision": "deferred"},
+        {"n": 24, "title": "[LPC] Big Mushroom", "source": "opengameart", "url": "https://opengameart.org/content/lpc-big-mushroom", "decision": "deferred-lpc-license-complexity"},
+        {"n": 25, "title": "Platformer Art: Mushroom Land", "source": "opengameart", "url": "https://opengameart.org/content/platformer-art-mushroom-land", "decision": "deferred"},
+        {"n": 26, "title": "MycoCrawler - Stylized Mushroom Creature", "source": "itchio", "url": "https://duendeds.itch.io/mycocrawler-stylized-mushroom-creature-animated-low-poly-character", "decision": "rejected-3d-too-heavy"},
+        {"n": 27, "title": "Dark Fantasy Enemy Sprites", "source": "itchio", "url": "https://catalone.itch.io/dark-fantasy-enemy-sprites", "decision": "deferred-unknown-license"},
+        {"n": 28, "title": "Mushroom Houses", "source": "opengameart", "url": "https://opengameart.org/content/mushroom-houses", "decision": "deferred-environment-not-enemy"}
+      ]
+    },
+    "weapons": {
+      "checked_count": 12,
+      "selected": [
+        {
+          "id": "opengameart:sword-sprites",
+          "title": "Sword Sprites",
+          "source": "opengameart",
+          "url": "https://opengameart.org/content/sword-sprites",
+          "license_verified": "CC-BY 3.0 option chosen",
+          "decision": "selected-downloaded-six-icons",
+          "local_files": [
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/weapons/sword1_wind_katana.png",
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/weapons/sword2_heavy_nodachi.png",
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/weapons/sword3_moon_tanto.png",
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/weapons/sword4_flame_blade.png",
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/weapons/sword5_frost_cyber_sword.png",
+            "artifacts/runs/gamefabrica-game-10/downloaded-assets/weapons/sword6_hunter_blade.png"
+          ]
+        }
+      ],
+      "checked_candidates": [
+        {"n": 29, "title": "Sci fi Katana (Sword)", "source": "itchio", "url": "https://royniel.itch.io/sci-fi-katana-sword", "decision": "deferred-unknown-license"},
+        {"n": 30, "title": "Low Poly Katana", "source": "itchio", "url": "https://theleggies.itch.io/low-poly-katana", "decision": "rejected-3d-not-needed"},
+        {"n": 31, "title": "Katana Master Sword", "source": "itchio", "url": "https://authenticlyosha.itch.io/katana-master-sword", "decision": "deferred-unknown-license"},
+        {"n": 32, "title": "Sword Sprites", "source": "opengameart", "url": "https://opengameart.org/content/sword-sprites", "decision": "selected-downloaded"},
+        {"n": 33, "title": "[LPC] Short Sword", "source": "opengameart", "url": "https://opengameart.org/content/lpc-short-sword", "decision": "deferred-lpc-license-complexity"},
+        {"n": 34, "title": "Sword", "source": "opengameart", "url": "https://opengameart.org/content/sword-0", "decision": "deferred"},
+        {"n": 35, "title": "32x sword icon", "source": "opengameart", "url": "https://opengameart.org/content/32x-sword-icon", "decision": "deferred"},
+        {"n": 36, "title": "Scimitar Sword", "source": "opengameart", "url": "https://opengameart.org/content/scimitar-sword", "decision": "deferred"},
+        {"n": 37, "title": "Battle Sword", "source": "opengameart", "url": "https://opengameart.org/content/battle-sword", "decision": "deferred"},
+        {"n": 38, "title": "Medieval Sword", "source": "opengameart", "url": "https://opengameart.org/content/medieval-sword", "decision": "deferred"},
+        {"n": 39, "title": "Katana San", "source": "itchio", "url": "https://jonathan-gauvin.itch.io/katana-sam", "decision": "rejected-likely-game-page"},
+        {"n": 40, "title": "Steel Sword (Low poly)", "source": "itchio", "url": "https://kaatana.itch.io/steel-sword-low-poly", "decision": "rejected-3d-not-needed"}
+      ]
+    },
+    "environment": {
+      "checked_count": 17,
+      "selected": [
+        {"id": "opengameart:2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions", "title": "2d Lost Garden Zelda style tiles resized to 32x32 with additions", "source": "opengameart", "url": "https://opengameart.org/content/2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions", "license_verified": "CC-BY 3.0", "decision": "selected-downloaded"},
+        {"id": "kenney:platformer-kit", "title": "Platformer Kit", "source": "kenney", "url": "https://kenney.nl/assets/platformer-kit", "license_verified": "CC0", "decision": "selected-downloaded-backup"},
+        {"id": "kenney:mini-dungeon", "title": "Mini Dungeon", "source": "kenney", "url": "https://kenney.nl/assets/mini-dungeon", "license_verified": "CC0", "decision": "selected-downloaded-backup"},
+        {"id": "kenney:light-masks", "title": "Light Masks", "source": "kenney", "url": "https://kenney.nl/assets/light-masks", "license_verified": "CC0", "decision": "selected-downloaded-support"}
+      ],
+      "checked_candidates": [
+        {"n": 41, "title": "The mana world: Forest Tileset", "source": "opengameart", "url": "https://opengameart.org/content/the-mana-worldforest-tileset", "decision": "rejected-gpl-2.0"},
+        {"n": 42, "title": "WIP - OHRRPGCE Compatable Forest Tiles", "source": "opengameart", "url": "https://opengameart.org/content/wip-ohrrpgce-compatable-forest-tiles-0", "decision": "deferred"},
+        {"n": 43, "title": "Top Down Forest Tileset", "source": "itchio", "url": "https://pixivan.itch.io/top-down-forest-tileset", "decision": "deferred-unknown-license"},
+        {"n": 44, "title": "Top-Down Forest Tileset", "source": "itchio", "url": "https://gametoolkit.itch.io/top-down-forest-tileset", "decision": "deferred-unknown-license"},
+        {"n": 45, "title": "Top down forest tileset pack", "source": "itchio", "url": "https://reimonkey.itch.io/forest-tileset-pack", "decision": "deferred-unknown-license"},
+        {"n": 46, "title": "2d Lost Garden Zelda style tiles 32x32", "source": "opengameart", "url": "https://opengameart.org/content/2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions", "decision": "selected-downloaded"},
+        {"n": 47, "title": "ZRPG Tiles", "source": "opengameart", "url": "https://opengameart.org/content/zrpg-tiles", "decision": "deferred"},
+        {"n": 48, "title": "World Map Tiles", "source": "opengameart", "url": "https://opengameart.org/content/world-map-tiles", "decision": "deferred"},
+        {"n": 49, "title": "Dark Forest - Sprites - Pixel art", "source": "itchio", "url": "https://cloud-guy.itch.io/dark-forest-sprites-pixel-art", "decision": "deferred-unknown-license"},
+        {"n": 50, "title": "Forest tilemap", "source": "itchio", "url": "https://lukas311202.itch.io/forest-tileset", "decision": "deferred-unknown-license"},
+        {"n": 51, "title": "Cute Forest Tilemap", "source": "itchio", "url": "https://sleet-studios.itch.io/cute-forest-tilemap", "decision": "deferred-unknown-license"},
+        {"n": 52, "title": "Forest Tileset", "source": "itchio", "url": "https://rubbertriangle.itch.io/forest-tilemap", "decision": "deferred-unknown-license"},
+        {"n": 53, "title": "Forest Tileset16x16", "source": "itchio", "url": "https://zdextiny.itch.io/forest-tilemap", "decision": "deferred-unknown-license"},
+        {"n": 54, "title": "Platformer Kit", "source": "kenney", "url": "https://kenney.nl/assets/platformer-kit", "decision": "selected-downloaded-backup"},
+        {"n": 55, "title": "Mini Dungeon", "source": "kenney", "url": "https://kenney.nl/assets/mini-dungeon", "decision": "selected-downloaded-backup"},
+        {"n": 56, "title": "Light Masks", "source": "kenney", "url": "https://kenney.nl/assets/light-masks", "decision": "selected-downloaded-support"},
+        {"n": 57, "title": "Modular Dungeon Kit", "source": "kenney", "url": "https://kenney.nl/assets/modular-dungeon-kit", "decision": "deferred-3d-ish-not-needed"}
+      ]
+    },
+    "audio": {
+      "checked_count": 22,
+      "selected": [
+        {"id": "opengameart:20-sword-sound-effects-attacks-and-clashes", "title": "20 Sword Sound Effects (Attacks and Clashes)", "source": "opengameart", "url": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes", "license_verified": "CC0", "decision": "selected-downloaded-two-zips"},
+        {"id": "opengameart:25-cc0-mud-sfx", "title": "25 CC0 mud sfx", "source": "opengameart", "url": "https://opengameart.org/content/25-cc0-mud-sfx", "license_verified": "CC0", "decision": "selected-downloaded"},
+        {"id": "opengameart:dark-woods-loop", "title": "Dark Woods Loop", "source": "opengameart", "url": "https://opengameart.org/content/dark-woods-loop", "license_verified": "CC0", "decision": "selected-downloaded"},
+        {"id": "opengameart:jungle-battle-loop", "title": "Jungle Battle Loop", "source": "opengameart", "url": "https://opengameart.org/content/jungle-battle-loop", "license_verified": "CC0", "decision": "selected-downloaded"},
+        {"id": "opengameart:battle-march-epic-orchestral-music-loop", "title": "Battle March - Epic Orchestral Music Loop", "source": "opengameart", "url": "https://opengameart.org/content/battle-march-epic-orchestral-music-loop", "license_verified": "CC-BY 3.0", "decision": "selected-downloaded"}
+      ],
+      "checked_candidates": [
+        {"n": 58, "title": "Sword Slash", "source": "itchio / Guntex17", "url": "https://guntex17.itch.io/sword-slash", "decision": "deferred-unknown-license"},
+        {"n": 59, "title": "Sword Slash", "source": "itchio / Solanum Team", "url": "https://solanumteam.itch.io/sword-slash", "decision": "deferred-unknown-license"},
+        {"n": 60, "title": "Sword Slash", "source": "itchio / Floop_12", "url": "https://floop-12.itch.io/sword-slash", "decision": "deferred-unknown-license"},
+        {"n": 61, "title": "Sword slash", "source": "itchio / Fabio.Coro10", "url": "https://fabiocoro10.itch.io/sword-slash", "decision": "deferred-unknown-license"},
+        {"n": 62, "title": "HellFire Slash", "source": "itchio / Grimmeon Studio", "url": "https://grimmeon.itch.io/hellfire-slash", "decision": "deferred-unknown-license"},
+        {"n": 63, "title": "20 Sword Sound Effects (Attacks and Clashes)", "source": "opengameart", "url": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes", "decision": "selected-downloaded"},
+        {"n": 64, "title": "Sword Swing", "source": "opengameart", "url": "https://opengameart.org/content/sword-swing", "decision": "deferred"},
+        {"n": 65, "title": "Medieval sound effects - Weapon impacts", "source": "opengameart", "url": "https://opengameart.org/content/medieval-sound-effects-weapon-impacts", "decision": "deferred"},
+        {"n": 66, "title": "Punches, hits, swords and squishes", "source": "opengameart", "url": "https://opengameart.org/content/punches-hits-swords-and-squishes", "decision": "rejected-cc-by-sa-complex-attribution"},
+        {"n": 67, "title": "Fantasy Weapons and Apparel SFX Library", "source": "opengameart", "url": "https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library", "decision": "deferred"},
+        {"n": 68, "title": "Knife sharpening slice 2", "source": "opengameart", "url": "https://opengameart.org/content/knife-sharpening-slice-2", "decision": "deferred"},
+        {"n": 69, "title": "Battle March - Epic Orchestral Music Loop", "source": "opengameart", "url": "https://opengameart.org/content/battle-march-epic-orchestral-music-loop", "decision": "selected-downloaded"},
+        {"n": 70, "title": "battle loop", "source": "opengameart", "url": "https://opengameart.org/content/battle-loop", "decision": "deferred"},
+        {"n": 71, "title": "Jungle Battle Loop", "source": "opengameart", "url": "https://opengameart.org/content/jungle-battle-loop", "decision": "selected-downloaded"},
+        {"n": 72, "title": "Mystical World Loop + Battle version", "source": "opengameart", "url": "https://opengameart.org/content/mystical-world-loop-battle-version", "decision": "rejected-cc-by-sa"},
+        {"n": 73, "title": "Fast fight / battle music (looped)", "source": "opengameart", "url": "https://opengameart.org/content/fast-fight-battle-music-looped", "decision": "deferred"},
+        {"n": 74, "title": "Bamboo Blitz", "source": "opengameart", "url": "https://opengameart.org/content/bamboo-blitz", "decision": "rejected-flac-only"},
+        {"n": 75, "title": "Forest 01", "source": "opengameart", "url": "https://opengameart.org/content/forest-01", "decision": "rejected-cc-by-sa"},
+        {"n": 76, "title": "Glizzy Elf Forest [RPG MUSIC PACK]", "source": "opengameart", "url": "https://opengameart.org/content/glizzy-elf-forest-rpg-music-pack", "decision": "deferred"},
+        {"n": 77, "title": "DAYDREAM OF A DEITY: Free Epic Boss Battle Music Loop", "source": "itchio / Fablefly Music", "url": "https://fablefly-music.itch.io/daydream-of-a-deity", "decision": "deferred-unknown-license"},
+        {"n": 78, "title": "JRPG style boss battle music pack", "source": "itchio / adonicipher", "url": "https://adonicipher.itch.io/jrpg-battle-pack", "decision": "deferred-unknown-license"},
+        {"n": 79, "title": "Free Dark Fantasy Boss Battle Music Pack Vol. 2", "source": "itchio / alkakrab", "url": "https://alkakrab.itch.io/fantasy-boss-battle-music-pack-vol-2", "decision": "deferred-unknown-license"}
+      ]
+    },
+    "utility": {
+      "checked_count": 3,
+      "selected": [],
+      "checked_candidates": [
+        {"n": 80, "title": "Input Prompts", "source": "kenney", "url": "https://kenney.nl/assets/input-prompts", "decision": "deferred-ui-remains-gamefabrica-generated"},
+        {"n": 81, "title": "Flag Pack", "source": "kenney", "url": "https://kenney.nl/assets/flag-pack", "decision": "deferred-not-gameplay-critical"},
+        {"n": 82, "title": "Development Essentials", "source": "kenney", "url": "https://kenney.nl/assets/development-essentials", "decision": "deferred-ui-remains-gamefabrica-generated"}
+      ]
+    }
+  }
+}
